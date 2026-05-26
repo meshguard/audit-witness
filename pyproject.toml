@@ -11,8 +11,8 @@ requires-python = ">=3.9"
 license = "Apache-2.0"
 
 [project.optional-dependencies]
+crypto = ["cryptography>=42"]
 dev = ["pytest>=8"]
 
 [project.scripts]
 mg-audit-verify = "audit_witness.verify:main"
-
